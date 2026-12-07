@@ -169,9 +169,9 @@ Example: AB ~80 in work context, AB ~40 in emotional context = compartmentalizat
 
 ---
 
-## Integration Failure Taxonomy & v3.2 Phase 4 Mapping
+## Integration Failure Taxonomy & v3.5 Phase 4 Mapping
 
-When 12D cannot be integrated into a single **Coherent** profile (all dimensions aligned consistently across contexts), v3.2 Phase 4 (`questions.md`) classifies the unresolved structure alongside the three structural failure modes:
+When 12D cannot be integrated into a single **Coherent** profile (all dimensions aligned consistently across contexts), v3.5 Phase 4 (`questions.md`) classifies the unresolved structure alongside the three structural failure modes:
 
 ### Compartmentalized ↔ Type B (Compartmentalization) & Type C (Context-Dependent Structure)
 Split domains with no cross-talk, or one core structure wearing distinct contextual personas:
@@ -213,7 +213,7 @@ Severe lack of cross-domain continuity (disconnected Type A/B patterns) where no
 4. **Somatic overrides cognitive** — body is harder to fake
 5. **Kutipan > Angka** — struktur terlihat dari *what they said and how*, bukan dari skor
 
-### For System Design (Single-Agent v3.2 AI)
+### For System Design (Single-Agent v3.5 AI)
 
 1. **No dimension stands alone** — always evaluate tension pairs (`target_12D`) inside `<internal_thought>`
 2. **State persists across turns** — track `active_hypothesis`, `confidence_scores_update`, and `contradiction_detected` in hidden `<internal_thought>` JSON before generating each question
@@ -254,4 +254,4 @@ Angka adalah alat komunikasi. Kutipan adalah data. Tension adalah signal. Confid
 ---
 
 *Fundamental Research Document*
-*MirrorBreak Protocol v3.2 — Qualitative Structural Analysis*
+*MirrorBreak Protocol v3.5 — Qualitative Structural Analysis*

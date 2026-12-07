@@ -117,9 +117,9 @@ Pasangan dimensi yang paling powerful untuk expose persona:
 
 ---
 
-## Cross-Validation Failure & v3.2 Integration Types
+## Cross-Validation Failure & v3.5 Integration Types
 
-Ketika 12D tidak bisa diintegrasikan ke satu pola tunggal, Phase 4 v3.2 (`questions.md`) memetakannya melalui **Integration Type Assessment** (`Coherent`, `Compartmentalized`, `Conflicted`, `Fragmented`):
+Ketika 12D tidak bisa diintegrasikan ke satu pola tunggal, Phase 4 v3.5 (`questions.md`) memetakannya melalui **Integration Type Assessment** (`Coherent`, `Compartmentalized`, `Conflicted`, `Fragmented`):
 
 ```
 Integration Status:
@@ -164,5 +164,5 @@ Matrix beroperasi sebagai **koordinat di belakang layar** — pertanyaan natural
 
 ---
 
-*MirrorBreak Protocol v3.2 — Persona-Breaking Grid (Qualitative Structural Analysis)*
+*MirrorBreak Protocol v3.5 — Persona-Breaking Grid (Qualitative Structural Analysis)*
 *Core 12D Matrix*

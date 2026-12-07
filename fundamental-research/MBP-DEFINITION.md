@@ -74,4 +74,4 @@ MirrorBreak Report terdiri dari:
 **Lihat:** `fundamental-research/EPISTEMOLOGY.md` untuk pemahaman mendalam.
 
 ---
-*MirrorBreak Protocol v3.2 — Qualitative Structural Analysis Framework*
+*MirrorBreak Protocol v3.5 — Qualitative Structural Analysis Framework*

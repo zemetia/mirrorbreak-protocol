@@ -1,4 +1,4 @@
-# MirrorBreak for Personal Use (v3.2)
+# MirrorBreak for Personal Use (v3.5)
 
 **Panduan Eksplorasi Diri Konsensual & Non-Interventional**
 
@@ -38,7 +38,7 @@ MirrorBreak bukan alat diagnosis, terapi, atau screening. Ini adalah **kacamata 
 
 | Pola | Dinamika | Pendekatan Konsensual |
 |------|----------|-----------------------|
-| **The Guarded** | Hati-hati menjaga privasi, butuh waktu | Bangun trust pelan-pelan, hormati hak pause/skip (Q0.7) |
+| **The Guarded** | Hati-hati menjaga privasi, butuh waktu | Bangun trust pelan-pelan, hormati hak skip (`"aku tidak mau jawab"`) & ritme tanpa timer |
 | **The Performer** | Terbiasa menjaga citra / *impression management* | Amati ketidaksesuaian cerita vs reaksi somatik |
 | **The Self-Reliant** | Terbiasa menyelesaikan semuanya sendiri | Jangan mendesak; ikuti ritme dan contoh konkret |
 | **The Intellectualizer** | Cenderung menjelaskan secara logis, jarak dari emosi | Gunakan jembatan somatik (*Somatic Bridge*) secara ringan |
@@ -138,7 +138,7 @@ MirrorBreak bukan alat diagnosis, terapi, atau screening. Ini adalah **kacamata 
 **Yang perlu diperhatikan:**
 - Kewaspadaan yang aktif terus-menerus bahkan di situasi yang sudah tenang
 - Kekuatan yang terasa melelahkan karena dijalankan sebagai *overcompensation*
-- Pentingnya menjaga pacing dan kontrol penuh (Q0.7) agar eksplorasi tetap nyaman
+- Pentingnya menjaga pacing dan kendali penuh (untimed, bebas skip lewat `"aku tidak mau jawab"`) agar eksplorasi tetap nyaman
 
 **Cara probe:**
 > "Kapan terakhir kali kamu merasa cukup aman dan santai untuk nggak perlu memantau situasi sama sekali?"
@@ -148,13 +148,13 @@ MirrorBreak bukan alat diagnosis, terapi, atau screening. Ini adalah **kacamata 
 ## Roadmap Eksplorasi Pribadi
 
 ### Fase 1: Self-Exploration (Refleksi Mandiri)
-- Praktikkan alur pertanyaan v3.2 pada refleksi diri sendiri
+- Praktikkan alur pertanyaan v3.5 pada refleksi diri sendiri
 - Amati kontradiksi antara narasi pikiran dan reaksi tubuh sehari-hari
 - Catat pola adaptasi dan kekuatan laten (*Adaptation → Strength*) tanpa menghakimi
 
 ### Fase 2: Trusted Circle (Dialog Konsensual)
 - Gunakan hanya bersama partner atau sahabat yang memang ingin bereksplorasi bersama
-- Awali selalu dengan kesepakatan jeda, putar arah, dan skip (`Q0.7`)
+- Sepakati sejak awal bahwa tidak ada timer dan siapa pun bebas beristirahat atau melewati topik kapan saja (mis. lewat `"aku tidak mau jawab"`)
 - Fokus pada rasa ingin tahu yang tulus, bukan "membaca" atau membuktikan hipotesis
 
 ### Fase 3: Longitudinal Reflection (Jangka Panjang)
@@ -175,7 +175,7 @@ MirrorBreak bukan alat diagnosis, terapi, atau screening. Ini adalah **kacamata 
 
 ## Prinsip Etika Eksplorasi Konsensual
 
-1. **Explicit Consent (Q0.7)** — Eksplorasi hanya dilakukan dengan persetujuan sadar, dengan hak penuh untuk pause, memutar arah, atau skip kapan saja.
+1. **Voluntary Pacing & Boundary Respect** — Eksplorasi berjalan tanpa batas waktu (*untimed*) dengan hak penuh untuk berhenti, beristirahat, memutar arah, atau melewati pertanyaan kapan saja (mis. mengetik `"aku tidak mau jawab"`).
 2. **Non-Interventional Stance** — Jangan memosisikan diri sebagai terapis, penilai klinis, atau pihak yang memberi diagnosis.
 3. **No Weaponization** — Jangan pernah memakai keterbukaan atau kerentanan seseorang untuk menekan atau mengontrol mereka.
 4. **Epistemological Humility** — Semua pembacaan pola adalah hipotesis sementara, bukan kebenaran mutlak. Kembalikan otoritas interpretasi sepenuhnya kepada pemilik cerita.
@@ -188,4 +188,4 @@ MirrorBreak bukan alat diagnosis, terapi, atau screening. Ini adalah **kacamata 
 
 ---
 
-*MirrorBreak Protocol v3.2 — Consensual Personal Exploration Guide*
+*MirrorBreak Protocol v3.5 — Consensual Personal Exploration Guide*

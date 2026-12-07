@@ -253,5 +253,5 @@ Guide untuk probing strategy
 ---
 
 *Epistemology Document v1.0*
-*MirrorBreak Protocol*
+*MirrorBreak Protocol v3.5*
 *Qualitative Structural Analysis Framework*

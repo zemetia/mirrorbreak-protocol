@@ -48,23 +48,18 @@ MirrorBreak is not about labeling personalities. It's about understanding the ad
 
 ---
 
-## The v3.2 Single-Agent Exploration Workflow (Phases 0–6)
+## The v3.5 Single-Agent Exploration Workflow (Phases 1–6)
 
-MirrorBreak v3.2 operates as a **single-agent, state-driven conversational protocol** (see [`questions.md`](./questions.md)). Before generating each user-facing question, the agent updates a hidden `<internal_thought>` JSON scratchpad tracking `current_phase`, `active_hypothesis`, `confidence_scores_update`, `contradiction_detected`, `selected_strategy`, and `target_12D`—delivering only one indirect, story-forcing question to the user.
+MirrorBreak v3.5 operates as a **single-agent, state-driven conversational protocol** (see [`questions.md`](./questions.md)) presented through a **single-question seamless UX** (see [`specs/ADAPTIVE-ASSESSMENT-UX.md`](./specs/ADAPTIVE-ASSESSMENT-UX.md)). Before generating each user-facing question, the agent updates a hidden `<internal_thought>` JSON scratchpad tracking `current_phase`, `active_hypothesis`, `confidence_scores_update`, `contradiction_detected`, `selected_strategy`, `target_12D`, and `pacing_state`—delivering only one indirect, story-forcing question per screen (`Continue` button, no phase labels, no overt quoting of prior answers).
 
-### Phase 0: Context Gathering (FIXED QUESTIONS)
-**Fixed: 100% | AI Generation: 0%**
+> **v3.5 Skip & Untimed Pacing Rule:** No separate Skip or Pause UI buttons and no standalone Phase 0 consent gate (`Q0.7`) are used. Users can skip any question naturally by typing `"aku tidak mau jawab"` (or natural ID/EN equivalents), and because the session is strictly **untimed**, users can rest or stop anytime.
 
-7 sequential probes (`Q0.1–Q0.7`) to establish baseline rapport, formative context, and explicit pacing/consent boundaries—without clinical gatekeeping or diagnostic screening:
-- **Q0.1–Q0.6:** Atmosphere Probe, Handler Pattern, Unwritten Curriculum, Contrast Moment (cultural baseline), Support Topology, and Reflex Archeology.
-- **Q0.7 (The Permission Slip):** Simple opt-in consent affirming the user's full control to pause, redirect, or skip anything uncomfortable at any time.
+### Phase 1: Core Pattern Exposure (Entry & Baseline)
+**Entry: 2–3 Pre-Loaded Opening Probes (0 ms) | AI Autonomy: Moderate | Strategy: Indirect Storytelling**
 
----
-
-### Phase 1: Core Pattern Exposure
-**AI Autonomy: Moderate | Strategy: Indirect Storytelling**
-
-Triggered when any 12D field has `confidence < 0.6`. Rather than fixed trait questions, the agent selects from 13 indirect storytelling probes (e.g., *Alien Reaction*, *Body Betrayal*, *Swallowed Truth*, *Power Silence*, *Flow State Probe*) anchored to specific memories (`"Kapan terakhir kali..."`).
+Phase 1 serves as the natural, non-blocking entry phase (absorbing former Phase 0 context & cultural contrast elements):
+- **Instant Opening Baseline (Turns 1–3):** 2–3 pre-loaded baseline questions covering formative emotional atmosphere & handler dynamics, cultural contrast & support topology, and stress reflex & unburdened flow (`0 ms` latency).
+- **Adaptive Storytelling Probes:** Triggered when any 12D field has `confidence < 0.6`. The agent selects from 13 indirect storytelling probes (e.g., *Alien Reaction*, *Body Betrayal*, *Swallowed Truth*, *Power Silence*, *Flow State Probe*) anchored to specific memories (`"Kapan terakhir kali..."`) as seamless thematic continuations without quoting prior answers.
 
 ---
 
@@ -196,39 +191,46 @@ MBP recognizes that behavior must be interpreted within its cultural meaning sys
 | v1.0 | EPDM (4 Dimensions) | Legacy (Superseded) | Empirical Pattern Deconstruction Model — 4 domain utama |
 | v1.1 | Matrix (12 Sub-Dimensions) | Integrated | Cross-structural sub-dimensions sebagai tension network |
 | v2.0–2.1 | Qualitative Reframe | Integrated | Epistemological clarity: NOT psychometrics, uncertainty quantification, cultural adaptation |
-| **v3.2** | **Single-Agent EPDM** | **✅ Current** | **Single-agent `<internal_thought>` state engine, Phases 0–6 (`Q0.1–Q0.7` context/consent, Phase 5 Resource & Resilience), consensual non-interventional self-exploration** ⭐ |
+| v3.2 | Single-Agent EPDM | Integrated | Single-agent `<internal_thought>` state engine, Phases 0–6 (`Q0.1–Q0.7`), Phase 5 Resource & Resilience |
+| **v3.5** | **Seamless Adaptive EPDM** | **✅ Current** | **Phases 1–6 (Phase 0 merged into Phase 1 entry), single-question seamless UX (`"aku tidak mau jawab"` skip, untimed flow, no explicit quoting), plus v3.5+ specs for Linguistic Calibration & Blind Telemetry** ⭐ |
 
 ## Repository Structure
 
 ```
 mirrorbreak-protocol/
-├── README.md                               # This overview
-├── questions.md                            # Canonical v3.2 single-agent prompt/spec (Indonesian) ⭐
-├── question-v2.md                          # Condensed English-framed v3.2 reference
+├── README.md                                        # This overview
+├── questions.md                                     # Canonical v3.5 single-agent prompt/spec (Indonesian) ⭐
+├── question-v2.md                                   # Condensed English-framed v3.5 reference
+├── specs/                                           # v3.5 UX & v3.5+ Architecture Plans ⭐
+│   ├── ADAPTIVE-ASSESSMENT-UX.md                    # Single-question UX, skip/untimed rules & anti-leakage
+│   ├── LINGUISTIC-CALIBRATION-PLAN.md               # Bilingual (ID/EN) baseline calibration plan (Planning)
+│   └── TELEMETRY-AND-SEMANTIC-AWARENESS-PLAN.md     # Deterministic telemetry & Blind Telemetry Rule (Planning)
 ├── core-model/
-│   └── MATRIX-v1.md                        # 12D Persona-Breaking Grid
+│   └── MATRIX-v1.md                                 # 12D Persona-Breaking Grid
 ├── fundamental-research/
-│   ├── EPISTEMOLOGY.md                     # MBP is NOT psychometric assessment ⭐
-│   ├── 12D-PHILOSOPHY.md                   # Tension network philosophy
-│   ├── CULTURAL-ADAPTATION.md              # Cultural context framework ⭐
-│   ├── MBP-DEFINITION.md                   # Official MBP definition
-│   └── 01-psychological-analysis.md        # Core structural output & analysis model
+│   ├── EPISTEMOLOGY.md                              # MBP is NOT psychometric assessment ⭐
+│   ├── 12D-PHILOSOPHY.md                            # Tension network philosophy
+│   ├── CULTURAL-ADAPTATION.md                       # Cultural context framework ⭐
+│   ├── MBP-DEFINITION.md                            # Official MBP definition
+│   └── 01-psychological-analysis.md                 # Core structural output & analysis model
 ├── docs/
-│   └── PERSONAL-USE.md                     # Guide for consensual personal exploration
+│   └── PERSONAL-USE.md                              # Guide for consensual personal exploration
 └── human-readable-guide/
-    ├── 01_what_is_mbp.md                   # Plain-English introduction
-    ├── 02_core_philosophy.md               # Adaptive systems & contradictions
-    ├── 03_the_12_dimensions.md             # Guide to the 12 dimensions
-    └── 04_the_6_phases_of_analysis.md      # Guide to v3.2 Phases 0–6
+    ├── 01_what_is_mbp.md                            # Plain-English introduction
+    ├── 02_core_philosophy.md                        # Adaptive systems & contradictions
+    ├── 03_the_12_dimensions.md                      # Guide to the 12 dimensions
+    └── 04_the_6_phases_of_analysis.md               # Guide to v3.5 Phases 1–6
 ```
 
 ---
 
 ## Quick Start
 
-### For AI Agent Implementation (v3.2)
-1. Use [`questions.md`](./questions.md) as the authoritative system instruction set (includes `<internal_thought>` JSON state format, Phases 0–6 rules, 13 Phase 1 probes, Integration Type Assessment, and few-shot turn example).
-2. See [`question-v2.md`](./question-v2.md) if you need a condensed English-framed v3.2 reference.
+### For AI Agent & UX Implementation (v3.5)
+1. Use [`questions.md`](./questions.md) as the authoritative system instruction set (includes `<internal_thought>` JSON state format, Phases 1–6 rules, 13 Phase 1 probes, Integration Type Assessment, and few-shot turn example).
+2. See [`question-v2.md`](./question-v2.md) if you need a condensed English-framed v3.5 reference.
+3. Follow [`specs/ADAPTIVE-ASSESSMENT-UX.md`](./specs/ADAPTIVE-ASSESSMENT-UX.md) for the single-question UI contract, `"aku tidak mau jawab"` skip rule, untimed flow, and anti-leakage / no-quoting invariants.
+4. Review the v3.5+ planning specs in [`specs/LINGUISTIC-CALIBRATION-PLAN.md`](./specs/LINGUISTIC-CALIBRATION-PLAN.md) and [`specs/TELEMETRY-AND-SEMANTIC-AWARENESS-PLAN.md`](./specs/TELEMETRY-AND-SEMANTIC-AWARENESS-PLAN.md).
 
 ### For Consensual Personal Exploration
 See [`docs/PERSONAL-USE.md`](./docs/PERSONAL-USE.md) and the plain-English walkthrough in [`human-readable-guide/01_what_is_mbp.md`](./human-readable-guide/01_what_is_mbp.md).
@@ -238,13 +240,13 @@ Start with:
 1. [`fundamental-research/EPISTEMOLOGY.md`](./fundamental-research/EPISTEMOLOGY.md) — What MBP is and is not
 2. [`fundamental-research/12D-PHILOSOPHY.md`](./fundamental-research/12D-PHILOSOPHY.md) — Tension network design
 3. [`core-model/MATRIX-v1.md`](./core-model/MATRIX-v1.md) — 12D Persona-Breaking Grid
-4. [`questions.md`](./questions.md) — Full v3.2 single-agent Phases 0–6 protocol
+4. [`questions.md`](./questions.md) — Full v3.5 single-agent Phases 1–6 protocol
 
 ---
 
 ## Status
 
-✅ **Active Protocol: v3.2 (EPDM)** — Consolidated around single-agent conversational exploration and consensual, non-interventional self-understanding. Not a diagnostic, clinical, or psychometric tool.
+✅ **Active Protocol: v3.5 (EPDM)** — Consolidated around seamless single-agent conversational exploration (Phases 1–6) and consensual, non-interventional self-understanding. Not a diagnostic, clinical, or psychometric tool.
 
 ---
 
@@ -256,4 +258,4 @@ MirrorBreak Protocol is designed for consensual personal exploration and qualita
 
 *Built with rigorous empirical methodology. No pseudo-science. No mysticism. Just structural analysis.*
 
-*MirrorBreak Protocol v3.2 — Qualitative Structural Analysis & EPDM Framework*
+*MirrorBreak Protocol v3.5 — Qualitative Structural Analysis & EPDM Framework*
