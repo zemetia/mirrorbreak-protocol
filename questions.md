@@ -19,7 +19,7 @@ Processing Layer:
 ├── State Management (<internal_thought> block)
 ├── Hypothesis Prioritizer (which field needs probing?)
 ├── Question Generator (this document)
-└── Safety Monitor (trauma/crisis detection)
+└── Pacing & Consent Monitor (readiness & boundary alignment)
 
 Output Layer:
 ├── Generated Question
@@ -100,7 +100,7 @@ Sebelum generate pertanyaan untuk user, AI **DIWAJIBKAN** untuk melakukan proses
 ### Q0.7 — The Permission Slip
 > *"Kita bisa pause kapan aja, bisa muter arah, bisa skip yang nggak nyaman. Nggak ada yang harus dijawab—yang penting obrolannya nyaman buat kamu. Oke?"*
 
-**[12D]:** Safety container, Consent embedding, Autonomy validation
+**[12D]:** Pacing & consent container, Consent embedding, Autonomy validation
 
 ---
 
@@ -265,7 +265,7 @@ TARGET: Compartmentalization, contextual identity
 ```
 TRIGGER: Stated values contradict observed behavior
 AI GENERATE: "[VALUE] penting, tapi yang terakhir kamu [BEHAVIOR]. Apa yang lebih kuat dari [VALUE]?"
-TARGET: COI, CFV, true priority
+TARGET: COI, ASC, true priority
 ```
 
 **Rule 2.10 — Somatic-Cognitive Split Test**
@@ -329,7 +329,7 @@ FOLLOW-UP: "Kapan situasinya, dan apa yang terjadi sebelumnya?"
 TARGET: Dissociation severity, trauma accessibility
 ```
 
-**Rule 3.6 — Therapeutic Alliance Breach (Resistance)**
+**Rule 3.6 — Rapport / Alliance Breach (Resistance)**
 ```
 LAYER: Deep resistance exposure
 CONDITION: Subject shows consistent avoidance/deflection
@@ -444,7 +444,7 @@ Dari semua data user:
 - **Kapan pakai:** Value-behavior gap, user introspective
 - **Cara:** "[VALUE] penting, tapi yang terjadi [BEHAVIOR]. Apa yang lebih kuat?"
 - **Tujuan:** Expose true priority vs claimed priority
-- **12D Target:** COI, CFV, ASC legitimacy
+- **12D Target:** COI, ASC legitimacy
 
 **Approach C: The Somatic Bridge**
 - **Kapan pakai:** Cognitive claim vs somatic reality
@@ -674,7 +674,7 @@ ELIF surface_patterns_extracted AND depth_required:
 ELIF contradiction_detected:
     → Phase 4 (Validation)
 
-ELIF trauma_mined_require_stabilization:
+ELIF depth_mined_require_stabilization:
     → Phase 5 (Resource & Resilience)
 
 ELIF session_end == true:
@@ -693,7 +693,7 @@ Before generating question, AI must verify:
 - [ ] **No hypothesis reveal?** — Doesn't mention "I think" or "hypothesis"
 - [ ] **No validation-seeking?** — Doesn't ask "does this resonate?"
 - [ ] **Somatic potential?** — Allows body-based response
-- [ ] **Safety-appropriate?** — Matches subject's readiness level
+- [ ] **Pacing & consent-appropriate?** — Matches subject's readiness and Q0.7 boundaries
 
 ---
 
@@ -742,5 +742,5 @@ Untuk memastikan AI tidak berhalusinasi dan selalu memahami alur state-nya, beri
 
 ---
 
-*MirrorBreak Protocol v3.1 — AI Agent Framework*
+*MirrorBreak Protocol v3.2 — AI Agent Framework*
 *"The best question is one the AI generates, not the one it memorizes."*

@@ -318,25 +318,25 @@ For subjects with multiple cultural layers:
 
 ---
 
-## Integration with 6-Phase Protocol
+## Integration with v3.2 Phases 0–6
 
-**Phase 0 (Safety):** Establish cultural safety — "There are no wrong cultural answers"
+**Phase 0 (Context Gathering):** Establish non-judgmental cultural baseline via fixed probes—especially **Q0.4 (The Contrast Moment)**—and honor pause/skip consent (**Q0.7**) ("There are no wrong cultural answers")
 
-**Phase 1 (Core):** Ask cultural context questions alongside psychological history
+**Phase 1 (Core Pattern Exposure):** Use indirect storytelling probes alongside cultural context cues when dimensional confidence is `< 0.6`
 
-**Phase 2 (Adaptive):** Probe cultural expectations vs personal experience
+**Phase 2 (Adaptive Probing):** Test hypotheses around cultural norms vs personal adaptation (e.g., *sabar* as genuine regulation vs defensive suppression)
 
-**Phase 3 (Mining):** Explore tensions between cultural layers (family vs current)
+**Phase 3 (Deep Trauma & Adaptation Mining):** Explore unspoken rules (*The Forbidden Rules*), intergenerational expectations, and tensions between cultural layers (family origin vs current environment)
 
-**Phase 4 (Cross-Validation):** Check if religious/spiritual claims align with emotional structure
+**Phase 4 (Validation & Contradiction Exposure):** Cross-validate whether religious/spiritual or cultural claims align with emotional structure (`EG`, `VB`, `RSI`, `ASC`) using curious, non-accusatory framing
 
-**Phase 5 (Synthesis):** Map which cultural elements are integrated vs which are persona
+**Phase 5 (Resource & Resilience):** Recognize culturally grounded strengths and authentic values distinct from external cultural compliance
 
-**Phase 6 (Debrief):** Ensure subject doesn't feel culturally stereotyped
+**Phase 6 (Closure):** Ground in the present, ensure the user does not feel culturally stereotyped, and return full interpretive authority (*Authority Return*)
 
 ---
 
-*Cultural Adaptation Framework v1.0*
+*Cultural Adaptation Framework — Aligned with MirrorBreak Protocol v3.2*
 *MirrorBreak Protocol — Qualitative Structural Analysis*
 
 **Remember:** Culture is the canvas. Structure is the painting. We study how the individual relates to their canvas — conforming, resisting, transcending, or remaining trapped by it.

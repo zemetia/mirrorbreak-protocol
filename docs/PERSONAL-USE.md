@@ -1,217 +1,191 @@
-# MirrorBreak for Personal Use
+# MirrorBreak for Personal Use (v3.2)
 
-**Versi Pribadi — Pengembangan Sambil Jalan**
+**Panduan Eksplorasi Diri Konsensual & Non-Interventional**
 
-> Ini adalah tools pribadi untuk membaca dan memahami orang — trauma, masa lalu, emosional, cara berpikir — melalui percakapan natural.
+> Ini adalah panduan pribadi untuk memahami pola adaptasi, pengalaman emosional, dan cara berpikir diri sendiri—serta berdialog secara konsensual dengan orang terdekat—melalui percakapan yang natural.
 
 ---
 
 ## Filosofi Penggunaan Pribadi
 
-MirrorBreak bukan alat diagnosis. Ini adalah **kacamata pemahaman** — membantu kamu lihat struktur adaptasi orang lain dengan lebih jelas.
+MirrorBreak bukan alat diagnosis, terapi, atau screening. Ini adalah **kacamata refleksi** — membantu kamu dan partner eksplorasimu melihat struktur adaptasi dengan lebih jernih dan tanpa penghakiman.
 
 **Gunakan untuk:**
-- Memahami partner, teman, tim, calon karyawan
-- Memahami diri sendiri
-- Menavigasi relasi dengan lebih aware
+- Eksplorasi dan refleksi diri sendiri (*self-understanding*)
+- Dialog mendalam yang konsensual dengan partner atau teman dekat
+- Memahami pola komunikasi dan dinamika relasi sehari-hari dengan lebih sadar
 
 **Jangan gunakan untuk:**
-- Men-label atau menghakimi
-- Manipulasi
-- Menggantikan professional help
+- Diagnosis klinis atau melabeli orang
+- Screening kandidat kerja, hiring, atau profiling tanpa persetujuan
+- Manipulasi atau memaksa keterbukaan
 
 ---
 
-## Siapa yang Bisa KAMU Analisa?
+## Konteks Eksplorasi & Dinamika Sinyal
 
-### 🟢 **Cocok Dianalisa (High Signal Quality)**
+### 🟢 **Sinyal Jelas (Refleksi Terbuka)**
 
-| Tipe | Kenapa Cocok | What You'll See |
-|------|--------------|-----------------|
-| **The Reflective** | Self-aware, mau introspect | Clear patterns, rich data |
-| **The Stoic** | Kontrol tinggi, defense kuat | Contradictions yang informatif |
-| **The Expressive** | Terbuka, emotional granularity tinggi | Direct access to emotional architecture |
-| **The Strategist** | Thinker, sistemik | Causal depth & abstraction bandwidth |
-| **The Wounded Healer** | Trauma processed, jadi wise | Clear adaptation patterns |
+| Pola | Karakteristik Konteks | What You'll Notice |
+|------|-----------------------|--------------------|
+| **The Reflective** | Terbiasa introspeksi, terbuka mengeksplorasi | Pola jelas, data naratif kaya |
+| **The Stoic** | Kontrol tinggi, regulasi cenderung menahan | Kontradiksi antara klaim tenang dan reaksi tubuh sangat informatif |
+| **The Expressive** | Terbuka, emotional granularity (EG) tinggi | Akses langsung ke dinamika emosi |
+| **The Strategist** | Thinker, sistemik | Causal depth (CDI) & abstraction bandwidth (AB) kuat |
+| **The Integrated Adapter** | Sudah banyak merefleksikan pengalaman lama | Pola adaptasi & konversi kekuatan (ASC) terlihat jernih |
 
-### 🟡 **Butuh Skill Lebih (Moderate Signal)**
+### 🟡 **Butuh Pacing Lebih Pelan (Moderate Signal)**
 
-| Tipe | Challenge | Approach |
-|------|-----------|----------|
-| **The Guarded** | Defensive, susah terbuka | Lebih waktu, trust building |
-| **The Performer** | Impression management tinggi | Cari inconsistency, somatic markers |
-| **The Dismissive** | Avoidant attachment | Jangan push, observasi dari behavior |
-| **The Intellectualizer** | Over-think, disconnect emosi | Somatic probing, body awareness |
+| Pola | Dinamika | Pendekatan Konsensual |
+|------|----------|-----------------------|
+| **The Guarded** | Hati-hati menjaga privasi, butuh waktu | Bangun trust pelan-pelan, hormati hak pause/skip (Q0.7) |
+| **The Performer** | Terbiasa menjaga citra / *impression management* | Amati ketidaksesuaian cerita vs reaksi somatik |
+| **The Self-Reliant** | Terbiasa menyelesaikan semuanya sendiri | Jangan mendesak; ikuti ritme dan contoh konkret |
+| **The Intellectualizer** | Cenderung menjelaskan secara logis, jarak dari emosi | Gunakan jembatan somatik (*Somatic Bridge*) secara ringan |
 
-### 🔴 **Berisiko / Limitasi Tinggi**
+### ⚠️ **Catatan Konteks Khusus (Jangan Salah Baca Sebagai Defense)**
 
-| Tipe | Risk | Kenapa |
-|------|------|--------|
-| **NPD (Narcissistic)** | False self dominant | Data = performance, bukan true self |
-| **Psychopathy** | Manipulatif, no genuine emotion | You'll read mask, not person |
-| **Active Psychosis** | Reality testing impaired | Ethical boundary, not useful |
-| **Severe Dissociation** | Fragmented self-states | Too complex without clinical training |
-| **High Emotional Dysregulation** | Reactive, unpredictable | Bisa retraumatize |
-
-### ⚠️ **Special Cases**
-
-| Tipe | Catatan |
-|------|---------|
-| **Genius / Highly Gifted** | Often async development — cognitive high tapi emotional/relational bisa underdeveloped. Lihat gap ini. |
-| **Autism Spectrum** | Different neurotype, bukan "adaptasi" dalam sense trauma-based. Perlu frame berbeda. |
-| **ADHD** | State-dependent, inconsistency adalah norm. Jangan baca sebagai "defense". |
-| **C-PTSD** | Complex layered — butuh waktu multiple sessions. Jangan expect clarity dalam satu sitting. |
+| Konteks | Catatan |
+|---------|---------|
+| **Highly Analytical / Gifted** | Perkembangan kognitif dan emosional sering tidak sinkron (*async*) — perhatikan gap AB/CDI vs VB/EG. |
+| **Neurodivergent Contexts (e.g., Autism Spectrum / ADHD)** | Perbedaan cara memproses informasi, fokus, atau energi bukan otomatis "defense trauma". Gunakan konteks sehari-hari sebagai baseline. |
+| **Layered Survival Patterns** | Pola yang terbentuk dari tekanan jangka panjang biasanya berlapis — eksplorasi terbaik dilakukan bertahap dalam beberapa sesi dengan pacing nyaman. |
 
 ---
 
-## Reading Different Types
+## Mengenal Berbagai Pola Adaptasi (Non-Diagnostik)
 
-### The Genius
+### The Analytical Over-Thinker
 
 **Tanda:**
-- Abstraction Bandwidth tinggi
-- Causal Depth dalam
-- Tapi bisa rigid (CRF rendah) atau socially awkward (VB rendah)
+- Abstraction Bandwidth (AB) tinggi
+- Causal Depth (CDI) dalam
+- Bisa kaku secara kognitif (CRF rendah) atau tertutup secara kerentanan (VB rendah)
 
 **Yang perlu diperhatikan:**
-- Intellectualization sebagai defense
-- Blind spot emotional / relational
-- Burnout patterns (high drive, low recovery)
+- Rasionalisasi/intelektualisasi sebagai cara menjaga jarak dari rasa tidak nyaman
+- Blind spot pada sinyal tubuh atau kebutuhan relasional
+- Kelelahan karena dorongan berpikir terus-menerus tanpa jeda pemulihan
 
 **Cara probe:**
-> "Kamu sering mikir berlebihan. Kapan terakhir kali kamu 'feel' tanpa analyze?"
+> "Kamu sering mikir sampai jauh ke depan. Kapan terakhir kali kamu 'merasakan' sesuatu tanpa langsung menganalisisnya?"
 
 ---
 
-### The NPD (Narcissistic Adaptation)
+### The Armored Performer (Status / Image Adaptation)
 
 **Tanda:**
-- RS sangat tinggi (sensitif dismissal)
-- Tapi ARP dominant (bukan compliant)
-- Lack genuine vulnerability (VB rendah)
-- Grandiosity cover shame
+- RS sangat tinggi (sensitif terhadap penolakan atau kehilangan pengakuan)
+- ARP cenderung dominan atau mengontrol situasi
+- VB rendah (menghindari kerentanan autentik)
+- Menjaga citra kuat untuk menutupi rasa malu atau takut dianggap tidak cukup
 
 **Yang perlu diperhatikan:**
-- Kamu akan baca "false self" — performa, bukan true self
-- Contradictions antara self-image vs behavior
-- Rage saat challenged
+- Yang muncul di awal sering berupa *performed self* — citra yang dijaga
+- Kontradiksi antara klaim percaya diri vs reaksi defensif saat dikritik
 
 **Cara probe:**
-> "Kapan terakhir kali kamu merasa 'not good enough'?"
+> "Kapan terakhir kali kamu merasa nggak cukup baik—meski dari luar kelihatannya baik-baik aja?"
 
-*Watch for: Deflection, anger, atau tidak bisa jawab*
+*Perhatikan: pengalihan topik, iritasi, atau kesulitan mengingat momen spesifik.*
 
 ---
 
-### The Codependent (Fawning Adaptation)
+### The Fawning Adapter (Harmony / Appeasement Pattern)
 
 **Tanda:**
-- People-pleasing DMC
-- CFV rejection/abandonment
-- RS tinggi tapi ARP compliant
-- VB selective/strategic (takut authentic)
+- RSI cenderung menahan ketegangan demi menjaga harmoni dengan orang lain
+- Core fear: penolakan atau ditinggalkan jika mengecewakan
+- RS tinggi dengan ARP cenderung compliant
+- VB selektif/strategis (ragu menunjukkan ketidaksetujuan yang autentik)
 
 **Yang perlu diperhatikan:**
-- Resentment buildup (tahu diri sendiri?)
-- Loss of self dalam relationship
-- Burnout dari over-giving
+- Penumpukan rasa kesal (*resentment*) yang tidak terucap
+- Kehilangan suara diri sendiri di tengah kebutuhan orang lain
+- Kelelahan akibat *over-giving*
 
 **Cara probe:**
-> "Kalau semua orang bahagia tapi kamu drained, apa yang kamu rasakan?"
+> "Kalau semua orang di sekitar kamu senang tapi kamu sendiri kehabisan energi, apa yang sebenarnya muncul di dalam?"
 
 ---
 
-### The Avoidant
+### The Self-Reliant Distancer (Hyper-Independence Pattern)
 
 **Tanda:**
-- VB closed/low
-- DMC withdrawal
-- ARP detached
-- CRF bisa tinggi (control via distance)
+- VB tertutup/rendah
+- Stress Response & RSI cenderung menarik diri (*withdrawal* / menjaga jarak)
+- ARP detached (menghindari ketergantungan pada otoritas maupun kedekatan)
+- COI internal sangat kuat (kontrol lewat jarak dan kemandirian penuh)
 
 **Yang perlu diperhatikan:**
-- Fear of engulfment (bukan abandonment)
-- Independence sebagai defense
-- Longing for connection tapi takut
+- Rasa terancam saat orang lain terlalu dekat (*fear of engulfment*)
+- Kemandirian ekstrem sebagai perisai dari kekecewaan relasional
+- Keinginan terhubung yang sering kalah oleh refleks menjaga jarak
 
 **Cara probe:**
-> "Kapan terakhir kali kamu benar-benar 'seen' oleh seseorang?"
+> "Kapan terakhir kali kamu benar-benar merasa 'dilihat' dan dipahami seseorang tanpa harus menjelaskan semuanya?"
 
 ---
 
-### The High-Functioning C-PTSD
+### The Hyper-Vigilant Achiever (Overcompensation Pattern)
 
 **Tanda:**
-- Hypervigilance (EG tinggi untuk threat reading)
-- ASC strong (wounds jadi strengths)
-- Tapi emotional regulation bisa dysregulated
-- Attachment issues
+- Kepekaan tinggi membaca suasana dan potensi masalah (EG tinggi pada sinyal ancaman)
+- ASC terlihat kuat di permukaan (mengubah kewaspadaan menjadi kompetensi)
+- Pengaturan ketegangan (RSI / Stress Response) mudah berpindah antara overdrive dan kelelahan
+- Trust perimeter yang ketat dalam relasi dekat
 
 **Yang perlu diperhatikan:**
-- Triggers seemingly random
-- Strength adalah overcompensation
-- Butuh safety dulu sebelum vulnerability
+- Kewaspadaan yang aktif terus-menerus bahkan di situasi yang sudah tenang
+- Kekuatan yang terasa melelahkan karena dijalankan sebagai *overcompensation*
+- Pentingnya menjaga pacing dan kontrol penuh (Q0.7) agar eksplorasi tetap nyaman
 
 **Cara probe:**
-> "Kapan kamu merasa 'safe enough to be yourself'?"
+> "Kapan terakhir kali kamu merasa cukup aman dan santai untuk nggak perlu memantau situasi sama sekali?"
 
 ---
 
-## Personal Roadmap Penggunaan
+## Roadmap Eksplorasi Pribadi
 
-### Fase 1: Self-Practice (1-3 bulan)
-- Praktik pada diri sendiri
-- Analisa orang-orang yang sudah kamu kenal baik
-- Validasi dengan real-world observation
+### Fase 1: Self-Exploration (Refleksi Mandiri)
+- Praktikkan alur pertanyaan v3.2 pada refleksi diri sendiri
+- Amati kontradiksi antara narasi pikiran dan reaksi tubuh sehari-hari
+- Catat pola adaptasi dan kekuatan laten (*Adaptation → Strength*) tanpa menghakimi
 
-### Fase 2: Trusted Circle (3-6 bulan)
-- Gunakan dengan partner, sahabat (dengan consent)
-- Refine probing questions
-- Build intuition
+### Fase 2: Trusted Circle (Dialog Konsensual)
+- Gunakan hanya bersama partner atau sahabat yang memang ingin bereksplorasi bersama
+- Awali selalu dengan kesepakatan jeda, putar arah, dan skip (`Q0.7`)
+- Fokus pada rasa ingin tahu yang tulus, bukan "membaca" atau membuktikan hipotesis
 
-### Fase 3: Professional Context (6-12 bulan)
-- Hiring / team assessment
-- Business partnerships
-- Due diligence orang
-
-### Fase 4: Advanced (12+ bulan)
-- Multiple sessions untuk deep patterns
-- Longitudinal tracking
-- Complex cases
+### Fase 3: Longitudinal Reflection (Jangka Panjang)
+- Bandingkan pola di konteks berbeda dari waktu ke waktu
+- Evaluasi mana pola yang merupakan kekuatan autentik (*genuine ASC*) dan mana yang merupakan "cicilan" adaptasi lama
 
 ---
 
-## Red Flags untuk Kamu sebagai Reader
+## Batasan & Pacing untuk Eksplorasi yang Sehat
 
-**Kamu perlu pause kalau:**
-- Merasa judgmental atau superior
-- Mau "fix" orang
-- Menggunakan info untuk manipulate
-- Ignoring someone's boundaries
-
-**Kamu perlu refer ke professional kalau:**
-- Nge-detect active suicidal ideation
-- Psychotic symptoms
-- Severe trauma yang kamu tidak equipped handle
-- Your own triggers activated
+**Kamu perlu pause, melambat, atau kembali ke grounding (Phase 5–6) kalau:**
+- Muncul dorongan untuk menghakimi, merasa paling tahu, atau ingin "memperbaiki" orang lain
+- Topik mulai terasa terlalu menekan atau melampaui kenyamanan saat ini
+- Kamu atau partner eksplorasimu menunjukkan tanda kelelahan emosional atau ingin mengganti topik
+- Eksplorasi terasa berubah dari rasa ingin tahu menjadi upaya mengontrol atau memaksa jawaban
 
 ---
 
-## Ethical Guidelines Pribadi
+## Prinsip Etika Eksplorasi Konsensual
 
-1. **Consent implicit** — Jangan probe someone who didn't agree to deep conversation
-2. **No weaponization** — Jangan pakai vulnerability mereka against them
-3. **Humility** — Kamu bisa salah. Matrix adalah heuristic, bukan truth.
-4. **Growth mindset** — Patterns bisa berubah. Jangan lock orang dalam label.
+1. **Explicit Consent (Q0.7)** — Eksplorasi hanya dilakukan dengan persetujuan sadar, dengan hak penuh untuk pause, memutar arah, atau skip kapan saja.
+2. **Non-Interventional Stance** — Jangan memosisikan diri sebagai terapis, penilai klinis, atau pihak yang memberi diagnosis.
+3. **No Weaponization** — Jangan pernah memakai keterbukaan atau kerentanan seseorang untuk menekan atau mengontrol mereka.
+4. **Epistemological Humility** — Semua pembacaan pola adalah hipotesis sementara, bukan kebenaran mutlak. Kembalikan otoritas interpretasi sepenuhnya kepada pemilik cerita.
 
 ---
 
 ## Catatan Penting
 
-> *"MirrorBreak adalah alat pemahaman, bukan alat kontrol. Semakin dalam kamu melihat orang, semakin besar tanggung jawabmu untuk melihat mereka dengan compassion."*
-
-Sistem ini berkembang seiring penggunaan. Document cases. Refine intuitions. Stay curious, stay humble.
+> *"MirrorBreak adalah cermin refleksi, bukan alat kontrol atau diagnosis. Semakin dalam kamu memahami pola adaptasi, semakin besar tanggung jawabmu untuk menjaga ruang yang bebas dari penghakiman."*
 
 ---
 
-*Dokumen ini untuk penggunaan pribadi Yoel.*
+*MirrorBreak Protocol v3.2 — Consensual Personal Exploration Guide*

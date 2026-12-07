@@ -160,7 +160,7 @@ Example: Analytical claim + Freeze response = pre-cognitive overwhelm
 ### 3. Cross-Domain Tension
 Different domains showing incompatible structures.
 
-Example: VB ~70 in therapy + VB ~20 in relationships = contextual persona
+Example: VB ~70 with close friends + VB ~20 in family/work = contextual persona
 
 ### 4. Temporal Tension
 Same dimension, different time, different position.
@@ -169,25 +169,23 @@ Example: AB ~80 in work context, AB ~40 in emotional context = compartmentalizat
 
 ---
 
-## Integration Failure Taxonomy
+## Integration Failure Taxonomy & v3.2 Phase 4 Mapping
 
-When 12D cannot be integrated into coherent profile:
+When 12D cannot be integrated into a single **Coherent** profile (all dimensions aligned consistently across contexts), v3.2 Phase 4 (`questions.md`) classifies the unresolved structure alongside the three structural failure modes:
 
-### Type A: Multiplicity (IFS Model)
-Multiple ego states with different 12D signatures.
-- Different parts have different AB, VB, ARP
-- Not inconsistent — genuinely multiple
-
-### Type B: Compartmentalization (Dissociation)
-Split domains with no cross-talk.
+### Compartmentalized ↔ Type B (Compartmentalization) & Type C (Context-Dependent Structure)
+Split domains with no cross-talk, or one core structure wearing distinct contextual personas:
 - Work persona: AB ~80, VB ~20, Dominant ARP
 - Home persona: AB ~40, VB ~70, Compliant ARP
-- No integration bridge
+- No integration bridge across contexts
 
-### Type C: Context-Dependent Structure
-Single structure, different expressions per context.
-- Core same, adaptation different
-- Can be integrated with context parameter
+### Conflicted ↔ Type A (Multiplicity / Opposing Internal Parts)
+Two opposing internal drives or ego states with different 12D signatures in active tension:
+- Different parts hold conflicting AB, VB, or ARP orientations
+- Experienced as two competing internal directions rather than one unified stance
+
+### Fragmented ↔ Unbridged Disconnection
+Severe lack of cross-domain continuity (disconnected Type A/B patterns) where no unifying narrative thread connects claimed identity, somatic stress response, and behavior.
 
 ---
 
@@ -215,17 +213,17 @@ Single structure, different expressions per context.
 4. **Somatic overrides cognitive** — body is harder to fake
 5. **Kutipan > Angka** — struktur terlihat dari *what they said and how*, bukan dari skor
 
-### For System Design (AI)
+### For System Design (Single-Agent v3.2 AI)
 
-1. **No dimension stands alone** — always pair analysis
-2. **Tension pairs are primary** — build detector around them
-3. **Confidence intervals reflect integration** — wide CI = tension unresolved
-4. **Synthesis prioritizes contradictions** — explain tensions, not smooth over
-5. **Output must include:**
-   - Supporting evidence (kutipan)
-   - Interpretation rationale
+1. **No dimension stands alone** — always evaluate tension pairs (`target_12D`) inside `<internal_thought>`
+2. **State persists across turns** — track `active_hypothesis`, `confidence_scores_update`, and `contradiction_detected` in hidden `<internal_thought>` JSON before generating each question
+3. **Confidence guides probing** — dimensions with `confidence < 0.6` route to Phase 1 storytelling probes; unresolved contradictions route to Phase 4
+4. **Surface tensions, never labels** — keep hypotheses hidden internally and deliver one indirect, story-forcing question
+5. **Structural synthesis includes:**
+   - Supporting evidence (kutipan & somatic/behavioral cues)
+   - Interpretation rationale & Integration Type (`Coherent / Compartmentalized / Conflicted / Fragmented`)
    - Alternative interpretations considered
-   - Why this interpretation was selected
+   - Why this interpretation was selected (and where uncertainty remains)
 
 ---
 
@@ -256,4 +254,4 @@ Angka adalah alat komunikasi. Kutipan adalah data. Tension adalah signal. Confid
 ---
 
 *Fundamental Research Document*
-*MirrorBreak Protocol v2.1 — Qualitative Structural Analysis*
+*MirrorBreak Protocol v3.2 — Qualitative Structural Analysis*

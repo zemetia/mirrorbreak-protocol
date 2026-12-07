@@ -41,10 +41,9 @@ Observe → Hypothesize → Stress Test → Affirm/Reject → Refine → Extract
 
 | Domain | Sub-Dimensi | Fungsi Tension |
 |--------|-------------|----------------|
-| **Kognitif** | 1. AB (Abstraction Bandwidth)<br>2. CDI (Causal Depth)<br>3. CRF (Cognitive Rigidity)<br>4. Processing Style | Validasi claim kognitif vs respons aktual |
-| **Emosional** | 5. EG (Emotional Granularity)<br>6. RSI (Regulation Strategy)<br>7. VB (Vulnerability Bandwidth)<br>8. Stress Response | Awareness-expression gap detector<br>Pre-cognitive truth exposure |
-| **Relasional** | 9. ARP (Authority Response)<br>10. RS (Recognition Sensitivity)<br>11. COI (Control Orientation) | Power dynamics & validation need detector |
-| **Adaptif** | 12. ASC (Adaptive Strength Conversion) | Legitimacy test — genuine vs glorified |
+| **Kognitif** | 1. AB (Abstraction Bandwidth)<br>2. CDI (Causal Depth Index)<br>3. CRF (Cognitive Rigidity/Flexibility)<br>4. Processing Style | Validasi claim kognitif vs respons aktual |
+| **Emosional** | 5. EG (Emotional Granularity)<br>6. RSI (Regulation Strategy Index)<br>7. VB (Vulnerability Bandwidth)<br>8. Stress Response | Awareness-expression gap detector<br>Pre-cognitive truth exposure |
+| **Relasional** | 9. ARP (Authority Response Pattern)<br>10. RS (Recognition Sensitivity)<br>11. COI (Control Orientation Index)<br>12. ASC (Adaptive Strength Conversion)* | Power dynamics, validation need, & control orientation<br>*Legitimacy test lintas-domain — genuine vs glorified adaptation |
 
 **Lihat:** `fundamental-research/12D-PHILOSOPHY.md` untuk pemahaman mendalam.
 
@@ -54,7 +53,7 @@ MirrorBreak Report terdiri dari:
 - Executive Summary (1 paragraf)
 - Core Structure (fear, drive, defense)
 - Cognitive Map (cara berpikir)
-| Emotional Architecture (kualitas & regulasi)
+- Emotional Architecture (kualitas & regulasi)
 - Relational Dynamics (attachment & power)
 - Latent Strengths (dari adaptasi)
 - Gap Analysis (persona vs inti)
@@ -75,4 +74,4 @@ MirrorBreak Report terdiri dari:
 **Lihat:** `fundamental-research/EPISTEMOLOGY.md` untuk pemahaman mendalam.
 
 ---
-*MBP v2.1 - Qualitative Structural Analysis Framework*
+*MirrorBreak Protocol v3.2 — Qualitative Structural Analysis Framework*

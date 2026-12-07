@@ -110,23 +110,28 @@ Pasangan dimensi yang paling powerful untuk expose persona:
 | **Processing Style × RSI** | Claim "think then feel" vs immediate suppression (intuitive bypass) |
 | **EG × VB** | High granularity + low bandwidth = emotional trap (paham tapi nggak bisa ekspresi) |
 | **RS × ARP** | High sensitivity + dominant response = dominance sebagai rejection compensation |
-| **VB × DMC** | Low vulnerability + "controlled disclosure" = strategic authenticity |
+| **VB × RSI** | Low vulnerability + suppression/controlled disclosure = strategic authenticity |
+| **CDI × COI** | Systemic causal awareness + rigid control = intellectualized over-management |
+| **CRF × AB** | Rigid binary framing in specific contexts despite high abstract flexibility claim |
 | **ASC × (EG+VB+RSI)** | Claim "strength from wound" vs emotional structure = glorification defense |
 
 ---
 
-## Cross-Validation Failure sebagai Output
+## Cross-Validation Failure & v3.2 Integration Types
 
-Ketika 12D tidak bisa diintegrasikan:
+Ketika 12D tidak bisa diintegrasikan ke satu pola tunggal, Phase 4 v3.2 (`questions.md`) memetakannya melalui **Integration Type Assessment** (`Coherent`, `Compartmentalized`, `Conflicted`, `Fragmented`):
 
 ```
-Integration Status: FAILED
-├── Type A: Multiplicity (IFS parts — ego state berbeda per konteks)
-├── Type B: Compartmentalization (dissociasi horizontal — split domains)
-└── Type C: Context-Dependent Structure (persona beda = struktur beda)
+Integration Status:
+├── Coherent            → Semua dimensi nyambung dan konsisten lintas konteks
+└── Tensions Unresolved (Integration Status: FAILED)
+    ├── Compartmentalized → Type B: Compartmentalization (split domains tanpa cross-talk)
+    │                       & Type C: Context-Dependent Structure (persona beda per konteks)
+    ├── Conflicted        → Dua dorongan/bagian internal yang saling bertentangan (terkait Type A: Multiplicity / IFS parts)
+    └── Fragmented        → Data antar domain tidak terhubung sama sekali (Type A/B tanpa benang merah)
 ```
 
-**Failure = finding.** Lebih informatif daripada profile yang clean.
+**Failure = finding.** Lebih informatif daripada profile yang dipaksa terlihat rapi.
 
 ---
 
@@ -138,10 +143,10 @@ Integration Status: FAILED
 |---------|----------|------------|---------------------|
 | AB | ~75 | 72% | "Saya suka breaking down complex problems" [line_12]; frequent use of frameworks [line_18] |
 | Processing Style | Analytical | 68% | Self-reported: "I think before I feel" [line_5] |
-| Stress-Somatic | Freeze | 85% | Response delay 3.2s [metadata]; "tubuh saya langsung kaku" [line_23] |
+| Stress Response | Freeze | 85% | Response delay 3.2s [metadata]; "tubuh saya langsung kaku" [line_23] |
 | RSI | Suppress | 70% | "I manage emotions well" [line_8]; no affective display observed |
 
-**Tension Detected:** AB + Processing Style (analytical claim) vs Stress-Somatic (freeze response <200ms)
+**Tension Detected:** AB + Processing Style (analytical claim) vs Stress Response (freeze response <200ms)
 
 **Interpretasi:** Analytical persona = cognitive override of pre-cognitive overwhelm. Somatic truth bypasses conscious narrative.
 
@@ -159,5 +164,5 @@ Matrix beroperasi sebagai **koordinat di belakang layar** — pertanyaan natural
 
 ---
 
-*MATRIX-v2.1 — Persona-Breaking Grid (Qualitative Structural Analysis)*
-*MirrorBreak Protocol*
+*MirrorBreak Protocol v3.2 — Persona-Breaking Grid (Qualitative Structural Analysis)*
+*Core 12D Matrix*
