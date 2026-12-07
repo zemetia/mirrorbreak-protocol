@@ -216,8 +216,8 @@ Severe lack of cross-domain continuity (disconnected Type A/B patterns) where no
 ### For System Design (Single-Agent v3.5 AI)
 
 1. **No dimension stands alone** — always evaluate tension pairs (`target_12D`) inside `<internal_thought>`
-2. **State persists across turns** — track `active_hypothesis`, `confidence_scores_update`, and `contradiction_detected` in hidden `<internal_thought>` JSON before generating each question
-3. **Confidence guides probing** — dimensions with `confidence < 0.6` route to Phase 1 storytelling probes; unresolved contradictions route to Phase 4
+2. **State persists across turns** — track `active_hypothesis`, `dimension_updates` (canonical 12D codes with `position_score` & `0..100` integer `confidence`), `rapport_confidence`, `integration_status`, and `contradiction_detected` in hidden `<internal_thought>` JSON before generating each question
+3. **Confidence guides probing** — dimensions with `confidence < 60` route to Phase 1 storytelling probes; unresolved contradictions route to Phase 4
 4. **Surface tensions, never labels** — keep hypotheses hidden internally and deliver one indirect, story-forcing question
 5. **Structural synthesis includes:**
    - Supporting evidence (kutipan & somatic/behavioral cues)

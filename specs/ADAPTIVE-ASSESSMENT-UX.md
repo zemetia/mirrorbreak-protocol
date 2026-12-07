@@ -30,7 +30,7 @@ To preserve ecological validity and psychological safety:
 ### 2.2 Behind-the-Scenes Adaptive Loop
 While the UI looks like a linear, pre-authored questionnaire:
 1. Turns `1–3` serve pre-loaded Phase 1 opening baseline questions (absorbing former Phase 0 formative, cultural contrast, support, and stress-reflex context).
-2. Behind the scenes, the agent updates its hidden `<internal_thought>` state (`current_phase`, `active_hypothesis`, `confidence_scores_update`, `contradiction_detected`, `selected_strategy`, `target_12D`, `pacing_state`).
+2. Behind the scenes, the single agent updates its hidden `<internal_thought>` state (`current_phase`, `turn_neutrality`, `active_hypothesis`, `dimension_updates`, `rapport_confidence`, `integration_status`, `contradiction_detected`, `selected_strategy`, `target_12D`, `pacing_state`) and commits updates to the 3 internal stores ([`AI-PROCESS-AND-DATA-MODEL.md`](./AI-PROCESS-AND-DATA-MODEL.md)).
 3. Each subsequent question is dynamically selected or generated across Phases `1–6` and delivered into the identical single-question screen format.
 
 ---

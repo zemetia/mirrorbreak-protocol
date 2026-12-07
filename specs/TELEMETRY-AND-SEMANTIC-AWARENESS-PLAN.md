@@ -57,7 +57,7 @@ Untuk setiap layar pertanyaan (dari pertanyaan selesai dirender hingga tombol `C
 ### Batasan Privasi untuk `semantic_revision_flag`
 - **Strictly Opt-In:** Hanya aktif jika pengguna memberikan persetujuan eksplisit di awal sesi (privacy consent).
 - **Zero Raw Draft Retention:** Evaluasi dilakukan secara lokal/ephemeral untuk menghasilkan flag kategorikal saja (mis. `true` / `"emotional_to_neutral"`). Teks draft yang dihapus **tidak disimpan** dan **tidak dikirim** ke LLM agar privasi pikiran yang batal diucapkan tetap terlindungi.
-- **Untimed Compatibility:** Karena sesi MBP v3.5 bersifat **untimed** (user boleh beristirahat kapan saja), jeda super panjang (mis. `ttft_ms > 60000 ms` atau tab tidak aktif / `document.hidden`) harus ditandai terpisah sebagai `idle_or_break` oleh backend agar waktu istirahat user tidak salah dibaca sebagai "hesitation trauma".
+- **Untimed Compatibility:** Karena sesi MBP v3.5 bersifat **untimed** (user boleh beristirahat kapan saja), jeda super panjang (mis. `ttft_ms > 60000 ms` atau tab tidak aktif / `document.hidden`) harus ditandai terpisah sebagai `idle_break_ignored: true` (`latency_status: "idle_break_ignored"`) oleh backend agar waktu istirahat user tidak salah dibaca sebagai "hesitation trauma".
 
 ---
 
@@ -71,6 +71,7 @@ Backend melakukan agregasi deterministik dengan membandingkan metrik giliran akt
     "latency_status": "baseline | fast | delayed | prolonged_hesitation | idle_break_ignored",
     "edit_friction": "low | moderate | high | heavy_self_censorship",
     "pacing_anomaly": "none | mid_sentence_freeze | rushed_deflection | extended_pause",
+    "idle_break_ignored": false,
     "language_shift_flags": [
       "semantic_revision_detected",
       "id_to_en_switch",
@@ -81,8 +82,8 @@ Backend melakukan agregasi deterministik dengan membandingkan metrik giliran akt
 ```
 
 ### Aturan Pemetaan Deterministik (Contoh Threshold Relatif)
-- **`latency_status`**:
-  - `idle_break_ignored`: tab sempat kehilangan fokus / durasi melebihi ambang istirahat (mis. `> 60s` tanpa aktivitas) → diabaikan sebagai sinyal psikologis.
+- **`idle_break_ignored` & `latency_status`**:
+  - `idle_break_ignored: true` (`latency_status: "idle_break_ignored"`): tab sempat kehilangan fokus / durasi melebihi ambang istirahat (mis. `> 60s` tanpa aktivitas) → diabaikan sebagai sinyal psikologis agar istirahat *untimed* tidak dianggap *hesitation*.
   - `fast`: `ttft_ms` jauh lebih cepat dari baseline pribadi bersamaan dengan jawaban singkat (*deflection* otomatis).
   - `baseline`: berada dalam rentang normal pengguna.
   - `delayed`: `ttft_ms` `1.75x – 3x` lebih lama dari baseline pribadi.
@@ -116,19 +117,23 @@ Dalam medium teks, **Text–Telemetry Gap** terjadi ketika isi teks final terlih
 <internal_thought>
 {
   "current_phase": "Phase 4",
+  "turn_neutrality": "defensive",
   "active_hypothesis": "Conflict avoidance masked by 'chill' persona",
-  "confidence_scores_update": {
-    "rsi_regulation": 0.84,
-    "stress_response": 0.79
+  "dimension_updates": {
+    "RSI": { "position_score": 20, "confidence": 84 },
+    "Stress_Response": { "position_score": 25, "categorical_pole": "freeze", "confidence": 79 }
   },
+  "rapport_confidence": 82,
+  "integration_status": "compartmentalized",
   "contradiction_detected": "Text–Telemetry Gap: User submits 'biasa aja kok, not a big deal' while telemetry shows prolonged_hesitation + heavy_self_censorship + mid_sentence_freeze",
   "selected_strategy": "Phase 4 Approach C - Somatic Bridge (gentle situational framing, NO telemetry mention)",
-  "target_12D": "AB x Stress Response, RSI",
+  "target_12D": "AB_x_Stress_Response, Processing_Style_x_RSI",
   "pacing_state": "soft_pivot",
   "telemetry_signal": {
     "latency_status": "prolonged_hesitation",
     "edit_friction": "heavy_self_censorship",
     "pacing_anomaly": "mid_sentence_freeze",
+    "idle_break_ignored": false,
     "language_shift_flags": ["semantic_revision_detected", "minimizer_added"]
   }
 }

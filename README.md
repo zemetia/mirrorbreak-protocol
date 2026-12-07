@@ -50,16 +50,16 @@ MirrorBreak is not about labeling personalities. It's about understanding the ad
 
 ## The v3.5 Single-Agent Exploration Workflow (Phases 1–6)
 
-MirrorBreak v3.5 operates as a **single-agent, state-driven conversational protocol** (see [`questions.md`](./questions.md)) presented through a **single-question seamless UX** (see [`specs/ADAPTIVE-ASSESSMENT-UX.md`](./specs/ADAPTIVE-ASSESSMENT-UX.md)). Before generating each user-facing question, the agent updates a hidden `<internal_thought>` JSON scratchpad tracking `current_phase`, `active_hypothesis`, `confidence_scores_update`, `contradiction_detected`, `selected_strategy`, `target_12D`, and `pacing_state`—delivering only one indirect, story-forcing question per screen (`Continue` button, no phase labels, no overt quoting of prior answers).
+MirrorBreak v3.5 operates as a **single-agent, state-driven conversational protocol** (see [`questions.md`](./questions.md)) backed by **3 internal stores** (`verbatim_turns`, `fact_dictionary` with scoped non-destructive append, and analytical state `dimension_states` / `hypotheses` / `tension_log` — see [`specs/AI-PROCESS-AND-DATA-MODEL.md`](./specs/AI-PROCESS-AND-DATA-MODEL.md)) and presented through a **single-question seamless UX** (see [`specs/ADAPTIVE-ASSESSMENT-UX.md`](./specs/ADAPTIVE-ASSESSMENT-UX.md)). Before generating each user-facing question, the single agent updates a hidden `<internal_thought>` JSON scratchpad tracking `current_phase`, `turn_neutrality`, `active_hypothesis`, `dimension_updates` (canonical 12D codes with `position_score` & `0–100` integer `confidence`), `rapport_confidence`, `integration_status`, `contradiction_detected`, `selected_strategy`, `target_12D`, and `pacing_state`—delivering only one indirect, story-forcing question per screen (`Continue` button, no phase labels, no overt quoting of prior answers).
 
-> **v3.5 Skip & Untimed Pacing Rule:** No separate Skip or Pause UI buttons and no standalone Phase 0 consent gate (`Q0.7`) are used. Users can skip any question naturally by typing `"aku tidak mau jawab"` (or natural ID/EN equivalents), and because the session is strictly **untimed**, users can rest or stop anytime.
+> **v3.5 Skip & Untimed Pacing Rule:** No separate Skip or Pause UI buttons and no standalone Phase 0 consent gate (`Q0.7`) are used. Users can skip any question naturally by typing `"aku tidak mau jawab"` (or natural ID/EN equivalents), and because the session is strictly **untimed**, users can rest or stop anytime (`idle_break_ignored: true` prevents untimed rest from being misread as hesitation).
 
 ### Phase 1: Core Pattern Exposure (Entry & Baseline)
 **Entry: 2–3 Pre-Loaded Opening Probes (0 ms) | AI Autonomy: Moderate | Strategy: Indirect Storytelling**
 
 Phase 1 serves as the natural, non-blocking entry phase (absorbing former Phase 0 context & cultural contrast elements):
 - **Instant Opening Baseline (Turns 1–3):** 2–3 pre-loaded baseline questions covering formative emotional atmosphere & handler dynamics, cultural contrast & support topology, and stress reflex & unburdened flow (`0 ms` latency).
-- **Adaptive Storytelling Probes:** Triggered when any 12D field has `confidence < 0.6`. The agent selects from 13 indirect storytelling probes (e.g., *Alien Reaction*, *Body Betrayal*, *Swallowed Truth*, *Power Silence*, *Flow State Probe*) anchored to specific memories (`"Kapan terakhir kali..."`) as seamless thematic continuations without quoting prior answers.
+- **Adaptive Storytelling Probes:** Triggered when any 12D dimension has `confidence < 60`. The agent selects from 13 indirect storytelling probes (e.g., *Alien Reaction*, *Body Betrayal*, *Swallowed Truth*, *Power Silence*, *Haunting Decision*, *Flow State & Nuance Probe*) anchored to specific memories (`"Kapan terakhir kali..."`) as seamless thematic continuations without quoting prior answers.
 
 ---
 
@@ -75,7 +75,7 @@ Tests internal hypotheses without revealing them or labeling the user:
 ### Phase 3: Deep Trauma & Adaptation Mining
 **AI Autonomy: High | Strategy: Core Vulnerability Extraction**
 
-Explores deeper survival structures when surface patterns are mapped and pacing/rapport confidence allows (`Rapport confidence > 0.8` for relational wound probes):
+Explores deeper survival structures when surface patterns are mapped and pacing/rapport confidence allows (`rapport_confidence > 80` for relational wound probes):
 - **Targeted Layers (`3.1–3.12`):** Pre-verbal somatic memory, attachment wounds, repetition compulsion, shame core, dissociation patterns, rapport/alliance resistance, implicit family rules, deferred living, protected core, pattern breakdown, trust perimeter, and adaptation cost accounting.
 
 ---
@@ -114,25 +114,29 @@ Ensures a grounded exit without validation-seeking: present-moment somatic groun
 - **AB (Abstraction Bandwidth)**: Concrete (0) ↔ Abstract (100)
 - **CDI (Causal Depth Index)**: Surface (0) ↔ Systemic (100)
 - **CRF (Cognitive Rigidity/Flexibility)**: Binary (0) ↔ Fluid (100)
-- **Processing Style**: Intuitive ↔ Analitis
+- **Processing_Style (Processing Style)**: Intuitive (0) ↔ Analytical (100) · `categorical_pole`: `intuitive | balanced | analytical`
 
 ### Domain Emosional
-- **EG (Emotional Granularity)**: Low resolution (0) ↔ High precision (100)
-- **RSI (Regulation Strategy Index)**: Suppress ↔ Express
+- **EG (Emotional Granularity)**: Low precision (0) ↔ High precision (100)
+- **RSI (Regulation Strategy Index)**: Suppress (0) ↔ Express (100)
 - **VB (Vulnerability Bandwidth)**: Closed (0) ↔ Authentic (100)
-- **Stress Response**: Freeze ↔ Fight/Flight
+- **Stress_Response (Stress Response)**: Freeze (0) ↔ Fight/Flight (100) · `categorical_pole`: `freeze | fawn | flight | fight | mixed`
 
 ### Domain Relasional
-- **ARP (Authority Response Pattern)**: Rebellious ↔ Dominant
+- **ARP (Authority Response Pattern)**: Rebellious (0) ↔ Compliant (50) ↔ Dominant (100) · `categorical_pole`: `rebellious | strategic_compliance | compliant | avoidant | dominant`
 - **RS (Recognition Sensitivity)**: Low (0) ↔ High (100)
 - **COI (Control Orientation Index)**: External (0) ↔ Internal (100)
-- **ASC (Adaptive Strength Conversion)**: Legitimacy test — genuine vs glorified adaptation
+- **ASC (Adaptive Strength Conversion)**: Glorified Adaptation (0) ↔ Genuine Integrated Strength (100) · `asc_legitimacy`: `unassessed | genuine | glorified`
 
-### Key Tension Pairs (Persona-Breaking)
-- **AB × Stress Response**: Claim "analytical" vs somatic freeze (pre-cognitive overwhelm)
-- **EG × VB**: High granularity + low bandwidth = emotional trap
-- **RS × ARP**: High sensitivity + dominant response = compensation pattern
-- **ASC × Emotional Structure**: Legitimacy test for glorification defense
+### 8 Official Tension Pairs (Persona-Breaking)
+- **AB × Stress Response** (`AB_x_Stress_Response`): Claim "analytical" vs somatic freeze (pre-cognitive overwhelm)
+- **Processing Style × RSI** (`Processing_Style_x_RSI`): Claim "think then feel" vs immediate suppression (intuitive bypass)
+- **EG × VB** (`EG_x_VB`): High granularity + low bandwidth = emotional trap
+- **RS × ARP** (`RS_x_ARP`): High sensitivity + dominant response = rejection compensation
+- **VB × RSI** (`VB_x_RSI`): Low vulnerability + suppression/controlled disclosure = strategic authenticity
+- **CDI × COI** (`CDI_x_COI`): Systemic causal awareness + rigid control = intellectualized over-management
+- **CRF × AB** (`CRF_x_AB`): Rigid binary framing despite high abstract flexibility claim
+- **ASC × Emotional Structure (EG+VB+RSI)** (`ASC_x_Emotional_Structure`): Legitimacy test for glorification defense
 
 ---
 
@@ -201,7 +205,8 @@ mirrorbreak-protocol/
 ├── README.md                                        # This overview
 ├── questions.md                                     # Canonical v3.5 single-agent prompt/spec (Indonesian) ⭐
 ├── question-v2.md                                   # Condensed English-framed v3.5 reference
-├── specs/                                           # v3.5 UX & v3.5+ Architecture Plans ⭐
+├── specs/                                           # v3.5 Architecture, UX & v3.5+ Plans ⭐
+│   ├── AI-PROCESS-AND-DATA-MODEL.md                 # Single-agent loop, 3 internal stores & entity keys ⭐
 │   ├── ADAPTIVE-ASSESSMENT-UX.md                    # Single-question UX, skip/untimed rules & anti-leakage
 │   ├── LINGUISTIC-CALIBRATION-PLAN.md               # Bilingual (ID/EN) baseline calibration plan (Planning)
 │   └── TELEMETRY-AND-SEMANTIC-AWARENESS-PLAN.md     # Deterministic telemetry & Blind Telemetry Rule (Planning)
@@ -227,10 +232,11 @@ mirrorbreak-protocol/
 ## Quick Start
 
 ### For AI Agent & UX Implementation (v3.5)
-1. Use [`questions.md`](./questions.md) as the authoritative system instruction set (includes `<internal_thought>` JSON state format, Phases 1–6 rules, 13 Phase 1 probes, Integration Type Assessment, and few-shot turn example).
-2. See [`question-v2.md`](./question-v2.md) if you need a condensed English-framed v3.5 reference.
-3. Follow [`specs/ADAPTIVE-ASSESSMENT-UX.md`](./specs/ADAPTIVE-ASSESSMENT-UX.md) for the single-question UI contract, `"aku tidak mau jawab"` skip rule, untimed flow, and anti-leakage / no-quoting invariants.
-4. Review the v3.5+ planning specs in [`specs/LINGUISTIC-CALIBRATION-PLAN.md`](./specs/LINGUISTIC-CALIBRATION-PLAN.md) and [`specs/TELEMETRY-AND-SEMANTIC-AWARENESS-PLAN.md`](./specs/TELEMETRY-AND-SEMANTIC-AWARENESS-PLAN.md).
+1. Use [`questions.md`](./questions.md) as the authoritative system instruction set (includes `<internal_thought>` JSON state format, Phases 1–6 rules, 13 Phase 1 probes, 8 official tension pairs, Integration Type Assessment, and few-shot turn example).
+2. Read [`specs/AI-PROCESS-AND-DATA-MODEL.md`](./specs/AI-PROCESS-AND-DATA-MODEL.md) for the single-agent conceptual loop, 3 internal stores (`verbatim_turns`, `fact_dictionary`, `dimension_states`/`hypotheses`/`tension_log`), and entity keys.
+3. See [`question-v2.md`](./question-v2.md) if you need a condensed English-framed v3.5 reference.
+4. Follow [`specs/ADAPTIVE-ASSESSMENT-UX.md`](./specs/ADAPTIVE-ASSESSMENT-UX.md) for the single-question UI contract, `"aku tidak mau jawab"` skip rule, untimed flow, and anti-leakage / no-quoting invariants.
+5. Review the v3.5+ planning specs in [`specs/LINGUISTIC-CALIBRATION-PLAN.md`](./specs/LINGUISTIC-CALIBRATION-PLAN.md) and [`specs/TELEMETRY-AND-SEMANTIC-AWARENESS-PLAN.md`](./specs/TELEMETRY-AND-SEMANTIC-AWARENESS-PLAN.md).
 
 ### For Consensual Personal Exploration
 See [`docs/PERSONAL-USE.md`](./docs/PERSONAL-USE.md) and the plain-English walkthrough in [`human-readable-guide/01_what_is_mbp.md`](./human-readable-guide/01_what_is_mbp.md).

@@ -80,14 +80,17 @@ Penambahan terstruktur di dalam blok `<internal_thought>` pada [`questions.md`](
 <internal_thought>
 {
   "current_phase": "Phase 2",
+  "turn_neutrality": "defensive",
   "active_hypothesis": "Suppression of interpersonal anger masked by minimizers",
-  "confidence_scores_update": {
-    "rsi_regulation": 0.78,
-    "vb_vulnerability": 0.35
+  "dimension_updates": {
+    "RSI": { "position_score": 22, "confidence": 78 },
+    "VB": { "position_score": 35, "confidence": 65 }
   },
+  "rapport_confidence": 74,
+  "integration_status": "unassessed",
   "contradiction_detected": "Narrative describes exhausting overwork yet closes with minimizers",
   "selected_strategy": "Rule 2.1 - Suppression Probe (thematic continuation)",
-  "target_12D": "RSI x VB",
+  "target_12D": "VB_x_RSI",
   "pacing_state": "normal",
   "linguistic_baseline": {
     "status": "locked",

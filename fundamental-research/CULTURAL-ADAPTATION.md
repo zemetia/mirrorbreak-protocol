@@ -320,7 +320,7 @@ For subjects with multiple cultural layers:
 
 ## Integration with v3.5 Phases 1–6
 
-**Phase 1 (Core Pattern Exposure — Entry & Baseline):** Establish non-judgmental cultural baseline right inside the 2–3 instant opening baseline turns (including the cultural contrast & support probes), honor untimed pacing and natural skip boundaries (`"aku tidak mau jawab"`) ("There are no wrong cultural answers"), and use indirect storytelling probes when dimensional confidence is `< 0.6`
+**Phase 1 (Core Pattern Exposure — Entry & Baseline):** Establish non-judgmental cultural baseline right inside the 2–3 instant opening baseline turns (including the cultural contrast & support probes), honor untimed pacing and natural skip boundaries (`"aku tidak mau jawab"`) ("There are no wrong cultural answers"), and use indirect storytelling probes when dimensional confidence is `< 60`
 
 **Phase 2 (Adaptive Probing):** Test hypotheses around cultural norms vs personal adaptation (e.g., *sabar* as genuine regulation vs defensive suppression)
 
